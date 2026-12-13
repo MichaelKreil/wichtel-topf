@@ -29,7 +29,7 @@
 		"assets": "node scripts/build-assets.ts",
 		"colors": "node scripts/theme-colors.ts",
 		"og": "node scripts/build-og.ts",
-		"upgrade": "npx npm-check-updates -u && npm install && npm audit fix"
+		"upgrade": "npx npm-check-updates -u && npm install && npm audit fix && biome migrate --write"
 	},
 	"author": "Michael Kreil",
 	"license": "MIT",
