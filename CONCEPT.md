@@ -21,11 +21,11 @@ participants, or that lets the organiser see the assignments, is out of scope.
 
 ## Roles
 
-| Role        | Has                       | Can                                                                 |
-| ----------- | ------------------------- | ------------------------------------------------------------------- |
-| Organiser   | Admin link                | Share the pot, remove people, add exclusions, re-issue personal links before the draw, close, delete |
-| Participant | Group link, personal link, code name | Join, leave before the draw, see their own code name and receiver |
-| Anyone with the group link | Group link        | See the title, who has joined, and after the draw the result list   |
+| Role                       | Has                                  | Can                                                                                                  |
+| -------------------------- | ------------------------------------ | ---------------------------------------------------------------------------------------------------- |
+| Organiser                  | Admin link                           | Share the pot, remove people, add exclusions, re-issue personal links before the draw, close, delete |
+| Participant                | Group link, personal link, code name | Join, leave before the draw, see their own code name and receiver                                    |
+| Anyone with the group link | Group link                           | See the title, who has joined, and after the draw the result list                                    |
 
 The organiser usually also takes part. They join through the group link like everybody else and
 get their own personal link and code name. The admin page tells them so and offers the group link
@@ -99,14 +99,14 @@ participant, a button leads to their own result above the list.
 
 All of these keep the organiser blind to the assignments.
 
-| Problem                                      | Before the draw                                   | After the draw                                |
-| -------------------------------------------- | ------------------------------------------------- | --------------------------------------------- |
-| Somebody typed their name wrong              | Remove them, they join again                      | Nothing, the name is only cosmetic            |
-| Somebody lost their personal link            | Re-issue the link; the old one stops working      | They use their code name and the group link   |
-| Somebody forgot their code name and lost the link | Re-issue the link, the new page shows the code name | Nothing. This is the one accepted dead end |
-| Somebody joined who should not have          | Remove them                                       | Delete the pot and start again                |
-| Somebody dropped out                         | Remove them                                       | Delete the pot and start again                |
-| Couples must not draw each other             | Add an exclusion                                  | Too late                                      |
+| Problem                                           | Before the draw                                     | After the draw                              |
+| ------------------------------------------------- | --------------------------------------------------- | ------------------------------------------- |
+| Somebody typed their name wrong                   | Remove them, they join again                        | Nothing, the name is only cosmetic          |
+| Somebody lost their personal link                 | Re-issue the link; the old one stops working        | They use their code name and the group link |
+| Somebody forgot their code name and lost the link | Re-issue the link, the new page shows the code name | Nothing. This is the one accepted dead end  |
+| Somebody joined who should not have               | Remove them                                         | Delete the pot and start again              |
+| Somebody dropped out                              | Remove them                                         | Delete the pot and start again              |
+| Couples must not draw each other                  | Add an exclusion                                    | Too late                                    |
 
 Re-issuing a link before the draw reveals nothing to the organiser, because the personal page
 shows no receiver yet. Re-issuing after the draw would let the organiser read the receiver, which

@@ -30,8 +30,7 @@ export interface Exclusion {
 }
 
 export type JoinResult =
-	| { ok: true; participant: Participant; isNew: boolean }
-	| { ok: false; error: 'closed' | 'name-taken' | 'full' };
+	{ ok: true; participant: Participant; isNew: boolean } | { ok: false; error: 'closed' | 'name-taken' | 'full' };
 
 export type CloseResult = { ok: true } | { ok: false; error: 'closed' | 'too-few' | 'impossible' };
 

@@ -29,21 +29,21 @@ npm run format   # auto-format with Biome
 
 ### Structure
 
-| Path                  | Purpose                                                       |
-| --------------------- | ------------------------------------------------------------- |
-| `src/worker.ts`       | Entry point for Cloudflare Workers (incl. daily cleanup cron) |
-| `src/server.ts`       | Entry point for Node.js (development, tests)                  |
-| `src/app.ts`          | Routes (Hono), shared by both entry points                    |
-| `src/store.ts`        | Data access, written against the async interface in `db.ts`   |
-| `src/db-d1.ts`        | Database driver for Cloudflare D1                             |
-| `src/db-node.ts`      | Database driver for `node:sqlite`                             |
-| `migrations/`         | SQL schema, used by both drivers                              |
-| `src/draw.ts`         | The drawing algorithm                                         |
+| Path                  | Purpose                                                                 |
+| --------------------- | ----------------------------------------------------------------------- |
+| `src/worker.ts`       | Entry point for Cloudflare Workers (incl. daily cleanup cron)           |
+| `src/server.ts`       | Entry point for Node.js (development, tests)                            |
+| `src/app.ts`          | Routes (Hono), shared by both entry points                              |
+| `src/store.ts`        | Data access, written against the async interface in `db.ts`             |
+| `src/db-d1.ts`        | Database driver for Cloudflare D1                                       |
+| `src/db-node.ts`      | Database driver for `node:sqlite`                                       |
+| `migrations/`         | SQL schema, used by both drivers                                        |
+| `src/draw.ts`         | The drawing algorithm                                                   |
 | `src/views/`          | Server-rendered HTML: `layout.ts`, shared `parts.ts`, one file per page |
-| `src/themes.ts`       | Background themes                                             |
-| `src/codenames.ts`    | Code name lists to choose from; a list's size limits the pot |
-| `public/static/`      | CSS, JS, generated images                                     |
-| `assets/backgrounds/` | Source photos for the backgrounds                             |
+| `src/themes.ts`       | Background themes                                                       |
+| `src/codenames.ts`    | Code name lists to choose from; a list's size limits the pot            |
+| `public/static/`      | CSS, JS, generated images                                               |
+| `assets/backgrounds/` | Source photos for the backgrounds                                       |
 
 Schema changes go into a new `migrations/NNNN_name.sql` file. Never edit an applied migration.
 
