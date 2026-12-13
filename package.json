@@ -22,7 +22,7 @@
 		"screenshots": "node scripts/screenshots.ts",
 		"smoke": "node scripts/smoke-test.ts",
 		"typecheck": "tsc --noEmit",
-		"lint": "biome check .",
+		"lint": "biome check --error-on-warnings .",
 		"format": "biome check --write .",
 		"check": "npm run typecheck && npm run lint && npm test",
 		"images": "./scripts/build-images.sh",
