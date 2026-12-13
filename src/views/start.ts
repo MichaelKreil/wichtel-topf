@@ -44,7 +44,7 @@ export function startPage(page: Page, { ttlDays, deletion }: StartPageProps): Ht
 				<legend>Codenamen</legend>
 				<div class="lists">
 					${CODE_NAME_LISTS.map(
-						(list) => html`<label>
+						(list) => html`<label class="list-option">
 							<input type="radio" name="codenames" value="${list.id}"${list.id === DEFAULT_LIST_ID ? ' checked' : ''}${list.tag ? html` data-tag="${list.tag}"` : ''}>
 							<span>
 								<b>${list.label}</b> <span class="capacity">bis zu ${list.names.length} Personen</span><br>

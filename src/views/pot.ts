@@ -37,7 +37,7 @@ export function potPage({ page, potPath, participants, me, error }: PotPageProps
 			<a class="button" href="${me.personalPath}">Zu deiner Seite</a>
 			<div class="row">
 				${icon('person', 22)}
-				<span>Nicht ${me.name}? Dann vergisst dieser Browser den Zugang, und du kannst dich eintragen. ${me.name} kommt mit dem persönlichen Link jederzeit wieder auf die eigene Seite.</span>
+				<p>Nicht ${me.name}? Dann vergisst dieser Browser den Zugang, und du kannst dich eintragen. ${me.name} kommt mit dem persönlichen Link jederzeit wieder auf die eigene Seite.</p>
 				<form method="post" action="${potPath}/wechseln">
 					<button type="submit" class="link">Jemand anderen eintragen</button>
 				</form>
